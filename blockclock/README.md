@@ -22,6 +22,21 @@ Self-test only (no output; exits nonzero on failure):
 ./blockclock --selftest
 ```
 
+## Example
+
+Test run from 2026-02-05:
+
+```sh
+./blockclock
+```
+
+```
+height: 935120
+hash: 0000000000000000000176c3880e5b0151aac50ad03b6c3cfc8603268b87b694
+bits: 0x1701fca1 (386006177)
+time: 1770296013 (2026-02-05 12:53:33 UTC)
+```
+
 ## What validation does
 
 - Parses the block and all transactions with strict bounds checks.
